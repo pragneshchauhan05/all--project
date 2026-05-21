@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+ 
+  <nav class="bg-white shadow-md p-4 fixed w-full top-0 z-10">
+    <div class="container mx-auto flex justify-between">
+      <h1 class="text-xl font-bold">MyPortfolio</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-blue-500">Home</a></li>
+        <li><a href="#about" class="hover:text-blue-500">About</a></li>
+        <li><a href="#skills" class="hover:text-blue-500">Skills</a></li>
+        <li><a href="#projects" class="hover:text-blue-500">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-500">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home" class="h-screen flex items-center justify-center bg-gradient-to-r from-blue-500 to-purple-600 text-white">
+    <div class="text-center">
+      <h2 class="text-4xl font-bold mb-4">Hi, I'm Pragnesh Chauhan</h2>
+      <p class="text-xl mb-6">Web Developer | Designer | Student</p>
+      <a href="#contact" class="bg-white text-blue-600 px-6 py-2 rounded-full font-semibold hover:bg-gray-200">Hire Me</a>
+    </div>
+  </section>
+
+
+  <section id="about" class="py-16 container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-6">About Me</h2>
+    <p class="text-center max-w-2xl mx-auto">
+      I am a passionate web developer who loves creating beautiful and functional websites.
+      I work with HTML, CSS, Tailwind CSS, and JavaScript to build responsive web applications.
+    </p>
+  </section>
+
+
+  <section id="skills" class="bg-gray-200 py-16">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-6">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="bg-white p-4 rounded shadow">HTML5</div>
+        <div class="bg-white p-4 rounded shadow">CSS3</div>
+        <div class="bg-white p-4 rounded shadow">Tailwind CSS</div>
+        <div class="bg-white p-4 rounded shadow">JavaScript</div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="projects" class="py-16 container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-6">Projects</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold">Project 1</h3>
+        <p>Personal Portfolio Website</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold">Project 2</h3>
+        <p>Weather App</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold">Project 3</h3>
+        <p>Todo List App</p>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="contact" class="bg-gray-800 text-white py-16">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-6">Contact Me</h2>
+      <form class="max-w-md mx-auto space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-2 rounded text-black" />
+        <input type="email" placeholder="Your Email" class="w-full p-2 rounded text-black" />
+        <textarea placeholder="Your Message" class="w-full p-2 rounded text-black"></textarea>
+        <button class="bg-blue-500 px-6 py-2 rounded hover:bg-blue-600">Send</button>
+      </form>
+    </div>
+  </section>
+
+
+  <footer class="bg-black text-white text-center p-4">
+    © 2026 Pragnesh Chauhan. All rights reserved.
+  </footer>
+
+</body>
+</html>
